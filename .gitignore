@@ -39,3 +39,4 @@ pykuai/tools/ffmpeg.exe
 pykuai/tools/ffprobe.exe
 pykuai/tools/*.dll
 
+/.idea
