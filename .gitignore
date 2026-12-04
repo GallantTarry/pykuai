@@ -40,3 +40,4 @@ pykuai/tools/ffprobe.exe
 pykuai/tools/*.dll
 
 /.idea
+.idea/modules.xml
